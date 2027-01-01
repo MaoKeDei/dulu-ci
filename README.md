@@ -7,7 +7,7 @@
 | 文件 | 需要易语言 | 作用 |
 |---|---|---|
 | `ui-smoke.yml` | 否 | windows-latest 上用 GDI+ + 真实微软雅黑渲染界面图，产出 artifact |
-| `build-e.yml` | 是 | 拉私有环境包 → 驱动 IDE 编译 → 上传 exe |
+| （编译） | — | 已迁到私有仓库 `dulu-source`，用 ebuild + ecl 命令行编译 |
 
 `build-e` 默认不跑，门控条件是仓库变量 `EPL_ENV_READY=true`。环境包没准备好时它直接跳过，不会产生一堆红色。
 
