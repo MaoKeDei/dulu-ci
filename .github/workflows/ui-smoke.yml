@@ -1,0 +1,36 @@
+name: ui-smoke
+
+# 无需易语言：在 windows-latest 上用 GDI+ + 真实微软雅黑渲染一张界面图
+# 用途：验证 CI 具备"改 UI -> 自动出图"的能力，未来配合 e2txt 的控件树做自动出图
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - "scripts/ui-smoke.ps1"
+      - ".github/workflows/ui-smoke.yml"
+
+jobs:
+  render:
+    runs-on: windows-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: 环境自检
+        shell: pwsh
+        run: |
+          Write-Output "OS: $([System.Environment]::OSVersion.VersionString)"
+          Write-Output "PS: $($PSVersionTable.PSVersion)"
+          Get-ChildItem C:\Windows\Fonts -Filter "msyh*" | Select-Object Name, Length | Format-Table -AutoSize
+          Get-Command e.exe -ErrorAction SilentlyContinue | Select-Object Source
+
+      - name: 渲染
+        shell: pwsh
+        run: pwsh -NoProfile -File scripts/ui-smoke.ps1
+
+      - name: 上传图片
+        uses: actions/upload-artifact@v4
+        with:
+          name: ui-render
+          path: scripts/out/*.png
+          if-no-files-found: error
