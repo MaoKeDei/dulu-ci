@@ -23,3 +23,17 @@
 
 - [x] `ui-smoke`：windows-latest 上 GDI+ 渲染、真实字体检测、artifact 上传
 - [ ] `build-e`：未验证。需环境包 + SendKeys 实测，失败时看 artifact 里的 `compile-failed.png`
+
+## 模块归属（按仓库所有者确认）
+
+| 模块 | 归属 | 能否公开分发 |
+|---|---|---|
+| `精易模块[v11.1.5].ec` | fork 自上游（原许可约束） | 依上游许可 |
+| `鱼刺私用户TCP客户端.ec` / `鱼刺类.多线程6.ec` | fork 自上游（原许可约束） | 依上游许可 |
+| `zyJson4.1.3.ec` | 仓库所有者自研/fork 维护 | 可 |
+| `protobuf.ec` / `newProtobuf.ec` / `pb.ec` | 仓库所有者自研 | 可 |
+| `哈希表_ASM.ec` / `安全异常处理.ec` / `miniblink.ec` | 仓库所有者自研 | 可 |
+| `dulu.e` | 仓库所有者自研 | 可 |
+| 易语言环境包 `epl-env.zip` | 易语言官方（商业软件） | **不可** |
+
+> 归属以仓库所有者确认为准；文件内可检索到的邮箱/论坛域名仅作线索，不构成作者判定。
