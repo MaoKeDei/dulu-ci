@@ -14,7 +14,9 @@ $root = Join-Path $stage 'root'
 New-Item -ItemType Directory -Force -Path $root | Out-Null
 
 # 收录：编译器 / 链接器 / 支持库 / 配置
-$includeExt = @('.exe', '.dll', '.fne', '.fnr', '.npk', '.ini', '.dat', '.cfg')
+$includeExt = @('.exe', '.dll', '.fne', '.fnr', '.lib', '.npk', '.ini', '.dat', '.cfg')
+# .lib 必收：static_lib 下全是 .lib（ExuiKrnln_static.lib / krnln_static.lib 等），
+# 漏了会把整个 static_lib 目录跳过，静态编译直接报找不到库
 $skipDirName = @('例程', '教程', '帮助', 'Help', 'Samples', 'Samples2', 'Docs', 'Doc',
     'Templates', '皮肤示例', 'video', 'images', 'img', '.git', '__pycache__')
 
