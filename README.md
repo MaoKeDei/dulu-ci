@@ -50,7 +50,6 @@
 
 - [`bot-dulu-src`](https://github.com/MaoKeDei/bot-dulu-src) — dulu.e 源码 + 静态扫描（私有）
 
----
 
 - 分类索引：[`MaoKeDei/repo-map`](https://github.com/MaoKeDei/repo-map)
 - 命名约定：`<产品线>-<角色>`；第三方项目保留上游名称并打 `third-party-fork`
