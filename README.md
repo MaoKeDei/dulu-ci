@@ -1,4 +1,12 @@
-# dulu-ci
+# bot-dulu-ci
+
+> 易语言工程 CI 试验：GDI+ 出图 + IDE 自动编译
+
+| 产品线 | 可见性 | 主语言 | 最后更新 |
+|---|---|---|---|
+| 机器人与易语言 `camzy-bot` | 🌐 公开 | PowerShell | 2027-01-01 |
+
+## 正文
 
 易语言工程的 GitHub Actions 试验仓库。**不含源码**——只放流水线和脚本，用来验证"能不能在 CI 里构建/出图"。
 
@@ -37,3 +45,13 @@
 | 易语言环境包 `epl-env.zip` | 易语言官方（商业软件） | **不可** |
 
 > 归属以仓库所有者确认为准；文件内可检索到的邮箱/论坛域名仅作线索，不构成作者判定。
+
+## 同线仓库
+
+- [`bot-dulu-src`](https://github.com/MaoKeDei/bot-dulu-src) — dulu.e 源码 + 静态扫描（私有）
+
+---
+
+- 分类索引：[`MaoKeDei/repo-map`](https://github.com/MaoKeDei/repo-map)
+- 命名约定：`<产品线>-<角色>`；第三方项目保留上游名称并打 `third-party-fork`
+- 私有项目统一置于 `MaoKeDei` 组织
